@@ -6,8 +6,9 @@ test("search finds churn reasons and filters to churned speakers", async ({ page
   await page.getByRole("button", { name: "Go" }).click();
   await expect(page.getByTestId("quote").first()).toBeVisible();
   await page.getByRole("button", { name: "Churned" }).click();
+  await expect(page.getByTestId("results")).toHaveAttribute("aria-busy", "false");
+  await expect(page.getByTestId("quote").filter({ hasNotText: "Churned" })).toHaveCount(0);
   await expect(page.getByTestId("quote").first()).toContainText("Churned");
-  for (const card of await page.getByTestId("quote").all()) await expect(card).toContainText("Churned");
 });
 
 test("a quote's reference opens the transcript at that moment", async ({ page }) => {

@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { api, ROLE_LABEL, ROLES, type Call, type Memo, type Quote, type Role } from "./api";
 
 type View = { kind: "search" } | { kind: "compare" } | { kind: "memo" } | { kind: "call"; id: string; t: string | null };
@@ -37,13 +37,18 @@ function TopicForm({ label, onSubmit, busy }: { readonly label: string; readonly
   );
 }
 
+/** Runs one request at a time from the UI's point of view: a slower, older response never replaces a newer one. */
 function useRequest<T>() {
   const [data, setData] = useState<T | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const seq = useRef(0);
   const run = async (p: Promise<T>) => {
+    const mine = ++seq.current;
     setBusy(true); setError("");
-    try { setData(await p); } catch (e) { setError(e instanceof Error ? e.message : String(e)); } finally { setBusy(false); }
+    try { const v = await p; if (mine === seq.current) setData(v); }
+    catch (e) { if (mine === seq.current) setError(e instanceof Error ? e.message : String(e)); }
+    finally { if (mine === seq.current) setBusy(false); }
   };
   return { data, busy, error, run };
 }
@@ -64,7 +69,7 @@ function SearchView() {
       </div>
       {r.error && <p className="error" role="alert">{r.error}</p>}
       {r.data?.length === 0 && <p className="muted">No quotes match. Try other words.</p>}
-      {r.data?.map((q) => <QuoteCard key={q.ref} q={q} />)}
+      <div aria-busy={r.busy} data-testid="results">{r.data?.map((q) => <QuoteCard key={q.ref} q={q} />)}</div>
     </section>
   );
 }
