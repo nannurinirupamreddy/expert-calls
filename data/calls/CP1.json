@@ -1,0 +1,29 @@
+{
+ "id": "CP1",
+ "role": "competitor",
+ "title": "Senior Sales Director, Paywise",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "When we compete with Ledgerly, we win about 40 percent of deals."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "We win on price. We are typically 20 to 25 percent cheaper per invoice."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "We lose when the buyer cares about approval workflow and Slack integration. Ledgerly is stronger there."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Their weak spot is multi-entity. We lead with it in every mid-market deal."
+  }
+ ]
+}

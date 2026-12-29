@@ -1,0 +1,29 @@
+{
+ "id": "E01",
+ "role": "expert",
+ "title": "Independent AP automation consultant",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "The mid-market AP automation market is roughly $3 billion in the US and growing about 12 percent a year."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "AI invoice capture is becoming a commodity. Accuracy is converging around 90 percent across vendors."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "The durable advantages are ERP integrations and approval workflow adoption."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Buyers in this segment usually evaluate three vendors and take four to six months to decide."
+  }
+ ]
+}

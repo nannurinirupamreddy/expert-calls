@@ -1,0 +1,29 @@
+{
+ "id": "C04",
+ "role": "customer",
+ "title": "CFO, 250-person software company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We chose Ledgerly because it was live in four weeks. Billflow quoted three months."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Our early-payment discounts captured went from almost nothing to about $70k last year."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Reporting is basic. I export to spreadsheets for the board pack every month."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "If they shipped real multi-entity, I would expand to our UK entity immediately."
+  }
+ ]
+}

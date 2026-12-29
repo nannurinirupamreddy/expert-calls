@@ -1,0 +1,34 @@
+{
+ "id": "C01",
+ "role": "customer",
+ "title": "Controller, 400-person logistics company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We moved to Ledgerly last spring. Onboarding took about six weeks, mostly mapping our NetSuite vendors."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Invoice approval used to take nine days on average. Now it is closer to three days."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "We pay roughly $48k a year. For what it saves my team, that feels fair."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "The biggest gap is multi-entity support. We run two subsidiaries and have to keep two separate Ledgerly workspaces."
+  },
+  {
+   "t": "07:13",
+   "speaker": "expert",
+   "text": "I would renew today. Support answers within a few hours, which matters at month end."
+  }
+ ]
+}

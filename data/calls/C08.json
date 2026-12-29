@@ -1,0 +1,29 @@
+{
+ "id": "C08",
+ "role": "customer",
+ "title": "AP Lead, nonprofit network",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "Grant coding is the reason we bought it. Ledgerly lets us split invoices across grants."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "We have 35 approvers, many of them part-time volunteers, and the email approvals work for them."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Our spend is small, about $15k a year, and we got a nonprofit discount."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "If prices rise much we would have to go back to spreadsheets."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "E02",
+ "role": "expert",
+ "title": "Fractional CFO advising 15 mid-market companies",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "Most of my clients care about time to close more than invoice cost."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Multi-entity support is the number one feature request I hear as companies grow past one subsidiary."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Price sensitivity is high in distribution and retail, lower in software companies."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "I recommend Ledgerly to NetSuite shops and Billflow to Sage Intacct shops."
+  }
+ ]
+}

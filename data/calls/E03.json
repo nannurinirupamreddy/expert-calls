@@ -1,0 +1,29 @@
+{
+ "id": "E03",
+ "role": "expert",
+ "title": "Former VP Product at an AP automation company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "Payments revenue, taking a fee on each vendor payment, is where the margins are in this category."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Ledgerly only recently started offering payments, so they are behind on that revenue stream."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Vendor portals create network effects if vendors log in regularly."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Rate limits and API reliability matter more as customers automate close processes."
+  }
+ ]
+}

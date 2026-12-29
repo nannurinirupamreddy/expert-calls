@@ -1,0 +1,29 @@
+{
+ "id": "CP4",
+ "role": "competitor",
+ "title": "Product Manager, ERP vendor AP module",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "ERP vendors are adding native AP automation, which is the long-term threat to standalone tools."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Our AP module is bundled, so for many customers it looks free."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Standalone tools like Ledgerly still win on user experience and approvals."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "In two or three years the basic invoice capture features will be table stakes."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+:root { --ink:#16191d; --muted:#5f6873; --line:#e1e4e8; --bg:#fbfbfa; --accent:#1f4fd1; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+* { box-sizing:border-box; } body { margin:0; } main { max-width:980px; margin:0 auto; padding:20px; }
+header { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+h1 { font-size:20px; margin:0; } h2 { font-size:17px; } h3 { margin:0 0 6px; font-size:14px; }
+.nav { margin-left:14px; color:var(--muted); text-decoration:none; padding-bottom:2px; } .nav.on { color:var(--ink); border-bottom:2px solid var(--accent); }
+.bar { display:flex; gap:8px; margin:14px 0 10px; } .bar input { flex:1; padding:10px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+button { font:inherit; border-radius:8px; padding:8px 14px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; } button:disabled { opacity:.6; }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; } .chip { background:#fff; color:var(--ink); border-color:var(--line); padding:4px 12px; }
+.chip.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+:focus-visible { outline:2px solid #f0b429; outline-offset:2px; }
+.quote { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:8px 0; }
+.quote p { margin:0 0 6px; } .quote footer { font-size:13px; color:var(--muted); }
+.tag { font-size:11px; font-weight:600; padding:1px 7px; border-radius:999px; text-transform:uppercase; letter-spacing:.04em; }
+.tag-customer { background:#e6f4ea; color:#1d6b35; } .tag-churned { background:#fdecea; color:#a1260d; } .tag-competitor { background:#fff4e0; color:#8a5300; } .tag-expert { background:#eaf0ff; color:#1f4fd1; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
+.memo { background:#fff; border:1px solid var(--line); border-radius:12px; padding:6px 18px 14px; } .memo li { margin:8px 0; }
+.cite { font-size:12px; margin-left:4px; padding:1px 6px; border-radius:6px; background:#eef2ff; color:var(--accent); text-decoration:none; }
+.transcript li { padding:6px 8px; border-radius:6px; } .transcript time { color:var(--muted); font-variant-numeric:tabular-nums; margin-right:6px; }
+.hl { background:#fff7d6; } .muted { color:var(--muted); } .small { font-size:13px; margin:4px 0 0; } .error { color:#a1260d; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }

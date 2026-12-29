@@ -1,0 +1,29 @@
+{
+ "id": "CP3",
+ "role": "competitor",
+ "title": "Former Account Executive at Ledgerly, now at a competitor",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "Ledgerly's net revenue retention was around 115 percent when I left last year."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Most expansion came from adding invoice volume, not new modules."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Sales cycles in the mid-market were about four months."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "The product team was stretched. Multi-entity kept getting pushed back."
+  }
+ ]
+}

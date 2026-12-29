@@ -1,0 +1,29 @@
+{
+ "id": "C07",
+ "role": "customer",
+ "title": "Head of Finance Ops, fintech startup",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We integrated through their API in about two weeks. The API docs are the best in the category."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Close went from eight days to five days after we automated accruals off Ledgerly data."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Security review was easy. They had SOC 2 Type II ready."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Our worry is scale. Their rate limits hit us during month-end batch jobs."
+  }
+ ]
+}

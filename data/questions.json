@@ -1,0 +1,22 @@
+[
+ {"q": "Why did customers churn?", "expect": ["CH1", "CH2", "CH3"]},
+ {"q": "How much did the renewal price increase for customers who left?", "expect": ["CH1"]},
+ {"q": "How long does onboarding take?", "expect": ["C01", "C04", "E05"]},
+ {"q": "How fast are invoices approved now?", "expect": ["C01"]},
+ {"q": "Is multi-entity support a problem?", "expect": ["C01", "CH3", "CP1", "E02", "C04"]},
+ {"q": "What is Ledgerly's win rate against Paywise?", "expect": ["CP1"]},
+ {"q": "How accurate is the AI invoice capture?", "expect": ["C02", "E01"]},
+ {"q": "What is net revenue retention?", "expect": ["CP3", "E04"]},
+ {"q": "How big is the market?", "expect": ["E01"]},
+ {"q": "Which ERP integrations are strongest?", "expect": ["CP2", "E02", "E05"]},
+ {"q": "Did the Sage Intacct sync have problems?", "expect": ["C03", "CH2", "E05"]},
+ {"q": "What threat do ERP vendors pose?", "expect": ["CP4", "E04"]},
+ {"q": "How long are sales cycles?", "expect": ["CP3", "E01"]},
+ {"q": "What do customers think of support?", "expect": ["C01", "C03", "CH2"]},
+ {"q": "Is there a payments revenue opportunity?", "expect": ["E03"]},
+ {"q": "Does the product work for construction companies?", "expect": ["C06"]},
+ {"q": "How do API rate limits affect customers?", "expect": ["C07", "E03"]},
+ {"q": "What savings from early payment discounts?", "expect": ["C04"]},
+ {"q": "Why do customers stay once approvals run in Slack?", "expect": ["E05", "C03", "CP1"]},
+ {"q": "How many invoices does a large customer process?", "expect": ["C02"]}
+]

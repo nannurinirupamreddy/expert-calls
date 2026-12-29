@@ -1,0 +1,29 @@
+{
+ "id": "CH1",
+ "role": "churned",
+ "title": "Former customer, Controller at a distribution company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We left Ledgerly after two years. The main reason was a 30 percent price increase at renewal."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "We moved to Paywise. Migration took about five weeks."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Honestly Ledgerly's approval workflow was better. Paywise won on price."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Ledgerly never offered a multi-year discount to keep us."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "CH3",
+ "role": "churned",
+ "title": "Former customer, VP Finance at a media company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We needed multi-entity across five legal entities and Ledgerly could not do it."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "They told us it was on the roadmap for two years in a row."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "We switched to an ERP-native AP module instead of a separate tool."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "I think they will lose more mid-market companies that grow into multiple entities."
+  }
+ ]
+}

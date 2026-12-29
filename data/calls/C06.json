@@ -1,0 +1,29 @@
+{
+ "id": "C06",
+ "role": "customer",
+ "title": "Controller, construction services company",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "Lien waivers and retainage are specific to construction, and Ledgerly does not handle them well."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "We still use it for standard vendors, about 70 percent of our spend."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "Pricing is per invoice above a threshold, which surprised us in our busy season."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "I would not recommend it to another construction firm without those features."
+  }
+ ]
+}

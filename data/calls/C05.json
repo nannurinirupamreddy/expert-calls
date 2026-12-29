@@ -1,0 +1,29 @@
+{
+ "id": "C05",
+ "role": "customer",
+ "title": "Director of Accounting, retail chain",
+ "company": "Ledgerly",
+ "date": "2026-11-04",
+ "turns": [
+  {
+   "t": "00:45",
+   "speaker": "expert",
+   "text": "We run 120 stores, so vendor volume is high and the vendor portal saved us a lot of phone calls."
+  },
+  {
+   "t": "02:22",
+   "speaker": "expert",
+   "text": "Duplicate invoice detection caught about 40 duplicates in the first quarter."
+  },
+  {
+   "t": "03:59",
+   "speaker": "expert",
+   "text": "The mobile approval app crashes on older Android phones our store managers use."
+  },
+  {
+   "t": "05:36",
+   "speaker": "expert",
+   "text": "Overall we plan to renew, but we are watching Paywise because they are cheaper per invoice."
+  }
+ ]
+}
